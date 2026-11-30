@@ -45,7 +45,21 @@
 
 ## حمایت مالی
 
-اگر این اپ به کارتان آمد، می‌توانید از توسعه آن حمایت کنید. (آدرس کیف پول به‌زودی اضافه می‌شود.)
+اگر این اپ به کارتان آمد، می‌توانید از توسعه آن حمایت کنید:
+
+**Gram (شبکه TON):**
+
+```
+UQBYE02U0KF3KNbu17oltrV4LnUt6yq4H4k1UJP6W8VH3TDo
+```
+
+**Tron (TRX یا USDT روی شبکه TRC20):**
+
+```
+TYzxayq1kgNXs3v9tBUd9oHAtX2eAyFCVH
+```
+
+قبل از ارسال، شبکه را دوباره بررسی کنید.
 
 ## مجوز
 
@@ -60,6 +74,8 @@ MIT — آزاد برای استفاده، تغییر و انتشار.
 A free, open-source SMS/MMS app for Android that looks and works like Apple's iOS Messages. Free, no ads, no tracking. Pure Java, Android framework APIs only.
 
 **Download:** [OpenMessages-2.1.apk](apk/OpenMessages-2.1.apk) or see [Releases](https://github.com/moh3n74/Open-Messages/releases). On first launch, set it as the default SMS app (required by Android 10+ to send and read SMS).
+
+**Donate:** Gram (TON) `UQBYE02U0KF3KNbu17oltrV4LnUt6yq4H4k1UJP6W8VH3TDo` · Tron (TRX / USDT-TRC20) `TYzxayq1kgNXs3v9tBUd9oHAtX2eAyFCVH`
 
 Open-source (MIT) SMS/MMS app for Android, modelled closely on Apple's iOS Messages, within what SMS/MMS on Android allows.
 Pure Java, Android framework APIs only (no AndroidX, no third-party libraries). minSdk 23, targetSdk 34. UI in English and Persian (فارسی), with RTL layouts and the Persian (Jalali) calendar when the phone is set to Persian.
