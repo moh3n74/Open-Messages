@@ -10,6 +10,19 @@
 
 آخرین نسخه (APK): [OpenMessages-2.1.apk](apk/OpenMessages-2.1.apk) — یا از بخش [Releases](https://github.com/moh3n74/Open-Messages/releases).
 
+### بررسی صحت فایل (SHA-256)
+
+- هش فایل `OpenMessages-2.1.apk`:
+```
+7d610ce7452f36315e4977db3d1bf3dc8cfcb96e92564df05928e2e3b794bd7c
+```
+- اثرانگشت گواهی امضا (Signing certificate SHA-256):
+```
+43fc07158a808f5e78fa59f9b817bbe4ddb7a447fd758c12009ebc60bb229316
+```
+
+بررسی در کامپیوتر: `sha256sum OpenMessages-2.1.apk` (ویندوز: `certutil -hashfile OpenMessages-2.1.apk SHA256`)
+
 ## نصب
 
 1. فایل APK را روی گوشی دانلود کنید و باز کنید. اگر اندروید پرسید، اجازه «نصب از منابع ناشناس» را برای مرورگر یا فایل‌منیجر بدهید.
@@ -74,6 +87,9 @@ MIT — آزاد برای استفاده، تغییر و انتشار.
 A free, open-source SMS/MMS app for Android that looks and works like Apple's iOS Messages. Free, no ads, no tracking. Pure Java, Android framework APIs only.
 
 **Download:** [OpenMessages-2.1.apk](apk/OpenMessages-2.1.apk) or see [Releases](https://github.com/moh3n74/Open-Messages/releases). On first launch, set it as the default SMS app (required by Android 10+ to send and read SMS).
+
+**SHA-256 of `OpenMessages-2.1.apk`:** `7d610ce7452f36315e4977db3d1bf3dc8cfcb96e92564df05928e2e3b794bd7c`  
+**Signing certificate SHA-256:** `43fc07158a808f5e78fa59f9b817bbe4ddb7a447fd758c12009ebc60bb229316`
 
 **Donate:** Gram (TON) `UQBYE02U0KF3KNbu17oltrV4LnUt6yq4H4k1UJP6W8VH3TDo` · Tron (TRX / USDT-TRC20) `TYzxayq1kgNXs3v9tBUd9oHAtX2eAyFCVH`
 
